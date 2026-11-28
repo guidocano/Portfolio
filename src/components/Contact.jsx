@@ -2,7 +2,7 @@ import './../App.css'
 
 export default function Contact() {
     return (
-              <section className="contact" id="contact">
+      <section className="contact" id="contact">
         <div className="max-width">
           <h2 className="title">Contact info</h2>
           <div className="contact-content">
@@ -34,10 +34,10 @@ export default function Contact() {
                 </div>
 
                 <div className="row">
-                  <a target="_blank" href="https://github.com/guidocano"><i className="fab fa-github" /></a>
+                  <a target="_blank" rel="noreferrer" href="https://github.com/guidocano"><i className="fab fa-github" /></a>
                   <div className="info">
                     <div className="head">
-                      <a target="_blank" href="https://github.com/guidocano">/guidocano</a>
+                      <a target="_blank" rel="noreferrer" href="https://github.com/guidocano">/guidocano</a>
                     </div>
                     <div className="sub-title">Github.</div>
                   </div>

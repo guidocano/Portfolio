@@ -3,10 +3,10 @@ import Typed from "typed.js";
 import { useEffect, useRef } from "react";
 
 export default function About() {
-  const el2 = useRef(null);
+  const typedRef = useRef(null);
 
   useEffect(() => {
-    const typed2 = new Typed(el2.current, {
+    const typed2 = new Typed(typedRef.current, {
       strings: ["a developer."],
       typeSpeed: 200,
       loop: false,
@@ -24,7 +24,7 @@ export default function About() {
         <div className="about-content">
           <div className="column right">
             <div className="text">
-              I'm Guido and I'm <span ref={el2}></span>
+              I'm Guido and I'm <span ref={typedRef}></span>
             </div>
             <p>
               I'm a software developer based in Buenos Aires, Argentina (GMT-3). Since 2023 I've been
