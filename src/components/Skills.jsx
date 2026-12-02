@@ -1,76 +1,94 @@
 import './../App.css'
 
+const skillsWeb = [
+  {
+    title: "React.js / Next.js",
+    icon: "fa-brands fa-react"
+  }, 
+  {
+    title: "JavaScript / TypeScript",
+    icon: "fab fa-js-square"
+  },
+  {
+    title: "Node.js",
+    icon: "fa-brands fa-node-js"
+  },
+  {
+    title: "SQL / Supabase",
+    icon: "fas fa-database"
+  },
+  {
+    title: "Git",
+    icon: "fa-brands fa-git-alt"
+  },
+  {
+    title: "HTML5 / CSS3",
+    icon: "fa-brands fa-html5"
+  },
+  {
+    title: "AI-assisted development",
+    icon: "fa-brands fa-claude"
+  }
+];
+
+const skillsBusiness = [
+  {
+    title: "Power Apps",
+    icon: "fa-brands fa-windows"
+  },
+  {
+    title: "Power Automate",
+    icon: "fa-brands fa-windows"
+  },
+  {
+    title: "Copilot Studio",
+    icon: "fa-brands fa-windows"
+  },
+  {
+    title: "SharePoint",
+    icon: "fa-brands fa-windows"
+  }
+];
+
+function SkillCard ({title, icon}) {
+  return (
+              <div>
+                <i className={icon}></i>
+                <span>{title}</span>
+              </div>
+  )
+}
+
+
 export default function Skills () {
     return (
               <section className="skills" id="skills">
         <div className="max-width">
           <h2 className="title">My skills</h2>
           <div className="skills-content">
+
             <div className="column" id="tecno">
-              {/* <div className="text">Software Engineering</div> */}
               <div className="text">Frontend & Web</div>
-              <div>
-                <i className="fa-brands fa-react"></i>
-                <span>React.js / Next.js</span>
-              </div>
-
-              <div>
-                <i className="fab fa-js-square"></i>
-                <span>JavaScript / TypeScript</span>
-              </div>
-
-              <div>
-                <i className="fa-brands fa-node-js"></i>
-                <span>Node.js</span>
-              </div>
-
-              <div>
-                <i className="fas fa-database"></i>
-                <span>SQL / Supabase</span>
-              </div>
-
-              <div>
-                <i className="fa-brands fa-git-alt"></i>
-                <span>Git</span>
-              </div>
-
-              <div>
-                <i className="fa-brands fa-html5"></i>
-                <span>HTML5 / CSS3</span>
-              </div>
-
-              <div>
-                <i className="fa-solid fa-wand-magic-sparkles"></i>
-                <span>AI-assisted coding</span>
-              </div>
+              {skillsWeb.map(({title, icon}) => {
+                return (
+                  <SkillCard title={title} icon={icon} key={title}/>
+                )
+              })}
             </div>
 
             <div className="column">
               <div className="text">Business Apps & Automation</div>
-
-              <div>
-                <i className="fa-brands fa-windows"></i>
-                <span>Power Apps</span>
-              </div>
-
-              <div>
-                <i className="fa-brands fa-windows"></i>
-                <span>Power Automate</span>
-              </div>
-
-              <div>
-                <i className="fa-brands fa-windows"></i>
-                <span>Copilot Studio</span>
-              </div>
-
-              <div>
-                <i className="fa-brands fa-windows"></i>
-                <span>SharePoint</span>
-              </div>
+              {skillsBusiness.map(({title, icon}) => {
+                return (
+                  <SkillCard title={title} icon={icon} key={title}/>
+                )
+              })}
             </div>
 
             <div className="column">
+
               <div className="text">Languages:</div>
+
               <div>
                 <div>
                   <i className="fas fa-globe-europe"></i>
@@ -82,6 +100,7 @@ export default function Skills () {
                   <span className="lang">Spanish:</span> <span>Native</span>
                 </div>
               </div>
+
             </div>
           </div>
         </div>
