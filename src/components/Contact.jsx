@@ -1,65 +1,82 @@
-import './../App.css'
+import "./../App.css";
+
+const contactItems = [
+  {
+    icon: "fas fa-envelope",
+    title: "guidocalciano@gmail.com",
+    subtitle: "Email",
+    link: "mailto:guidocalciano@gmail.com",
+  },
+  {
+    icon: "fab fa-github",
+    title: "/guidocano",
+    subtitle: "GitHub",
+    link: "https://github.com/guidocano",
+    target: "_blank",
+  },
+  {
+    icon: "fab fa-linkedin",
+    title: "/gcalciano",
+    subtitle: "LinkedIn",
+    link: "https://www.linkedin.com/in/gcalciano/",
+    target: "_blank",
+  },
+];
+
+function ContactCard({ icon, title, subtitle, link, target }) {
+  const rel = target ? "noreferrer" : undefined;
+  return (
+    <div className="row">
+      <a target={target} rel={rel} className="head" href={link}>
+        <i className={icon} />
+      </a>
+      <div className="info">
+        <a
+          className="head"
+          target={target}
+          rel={rel}
+          href={link}
+        >
+          {title}
+        </a>
+        <div className="sub-title">{subtitle}</div>
+      </div>
+    </div>
+  );
+}
 
 export default function Contact() {
-    return (
-      <section className="contact" id="contact">
-        <div className="max-width">
-          <h2 className="title">Contact info</h2>
-          <div className="contact-content">
-            <div className="column left">
-              <div className="text">Get in Touch</div>
-              <p>
-                You can find me on any of the following networks. Contact me for
-                any question!
-              </p>
-              <br />
-              <div className="icons">
-                <div className="row">
-                  <i className="fas fa-map-marker-alt"></i>
-                  <div className="info">
-                    <div className="head">&ensp;CABA</div>
-                    <div className="sub-title">
-                      &ensp;Buenos Aires, Argentina.
-                    </div>
-                  </div>
-                </div>
-                <div className="row">
-                  <a className="head" href="mailto:guidocalciano@gmail.com"><i className="fas fa-envelope"/></a>
-                  <div className="info">
-                    <a className="head" href="mailto:guidocalciano@gmail.com">
-                      guidocalciano@gmail.com
-                    </a>
-                    <div className="sub-title">E-mail.</div>
-                  </div>
-                </div>
-
-                <div className="row">
-                  <a target="_blank" rel="noreferrer" href="https://github.com/guidocano"><i className="fab fa-github" /></a>
-                  <div className="info">
-                    <div className="head">
-                      <a target="_blank" rel="noreferrer" href="https://github.com/guidocano">/guidocano</a>
-                    </div>
-                    <div className="sub-title">Github.</div>
-                  </div>
-
-                </div>
-
-
-                <div className="row">
-                  <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/gcalciano/"><i className="fab fa-linkedin"/></a>
-                  <div className="info">
-                    <div className="head">
-                      <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/gcalciano/">
-                        /gcalciano
-                      </a>
-                    </div>
-                    <div className="sub-title">Linkedin.</div>
-                  </div>
+  return (
+    <section className="contact" id="contact">
+      <div className="max-width">
+        <h2 className="title">Contact info</h2>
+        <div className="contact-content">
+          <div className="column left">
+            <div className="icons">
+              <div className="row">
+                <i className="fas fa-map-marker-alt"></i>
+                <div className="info">
+                  <div className="head">Buenos Aires, Argentina</div>
+                  <div className="sub-title">GMT-3</div>
                 </div>
               </div>
+
+              {contactItems.map(({ icon, title, subtitle, link, target }) => {
+                return (
+                  <ContactCard
+                    icon={icon}
+                    title={title}
+                    subtitle={subtitle}
+                    link={link}
+                    target={target}
+                    key={title}
+                  />
+                );
+              })}
             </div>
           </div>
         </div>
-      </section>
-    )
+      </div>
+    </section>
+  );
 }
