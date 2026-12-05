@@ -3,7 +3,7 @@ import { useEffect, useRef } from "react";
 import Typed from "typed.js";
 
 export default function Home () {
-      const el1 = useRef(null);
+      const el1 = useRef<HTMLSpanElement>(null);
 
         useEffect(() => {
       

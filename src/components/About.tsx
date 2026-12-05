@@ -3,7 +3,7 @@ import Typed from "typed.js";
 import { useEffect, useRef } from "react";
 
 export default function About() {
-  const typedRef = useRef(null);
+  const typedRef = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
     const typed2 = new Typed(typedRef.current, {
