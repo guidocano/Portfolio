@@ -45,6 +45,7 @@ function ContactCard({ icon, title, subtitle, link, target }) {
   );
 }
 
+
 export default function Contact() {
   return (
     <section className="contact" id="contact">

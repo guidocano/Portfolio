@@ -615,7 +615,6 @@ color:#2878c9;
 .contact .title::after{
     background: #111;
     content: "get in touch";
-    /* content: "find me"; */
 }
 .contact .contact-content .column{
     width: calc(90%);
