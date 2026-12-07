@@ -1,6 +1,14 @@
 import "./../App.css";
 
-const contactItems = [
+type ContactItem = {
+    icon: string;
+    title: string;
+    subtitle: string;
+    link: string;
+    target?: "_blank"
+}
+
+const contactItems: ContactItem[] = [
   {
     icon: "fas fa-envelope",
     title: "guidocalciano@gmail.com",
@@ -23,7 +31,7 @@ const contactItems = [
   },
 ];
 
-function ContactCard({ icon, title, subtitle, link, target }) {
+function ContactCard({ icon, title, subtitle, link, target } : ContactItem) {
   const rel = target ? "noreferrer" : undefined;
   return (
     <div className="row">
@@ -54,6 +62,7 @@ export default function Contact() {
         <div className="contact-content">
           <div className="column left">
             <div className="icons">
+              
               <div className="row">
                 <i className="fas fa-map-marker-alt"></i>
                 <div className="info">

@@ -1,6 +1,14 @@
 import "./../App.css";
 
-const projects = [
+type ProjectItem = {
+    title: string; 
+    description: string;
+    link: string;
+    icon: string;
+    badge?: string
+}
+
+const projectItems : ProjectItem[] = [
   {
     title: "Stampit", 
     description: "Travel social network to collect passport stamps of the places you visit. Built with Next.js and Supabase.",
@@ -28,7 +36,7 @@ const projects = [
   }
 ];
 
-function ProjectCard ({title, description, link, icon, badge}) {
+function ProjectCard ({title, description, link, icon, badge}: ProjectItem) {
   return (
           <div className="card">
             <a
@@ -58,7 +66,7 @@ export default function Projects() {
         <div className="serv-content">
 
           {
-          projects.map((project) => {
+          projectItems.map((project) => {
             return <ProjectCard title={project.title} description={project.description} icon={project.icon} badge={project.badge} link={project.link} key={project.title}/>
           })
           }

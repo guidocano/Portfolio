@@ -1,6 +1,11 @@
 import './../App.css'
 
-const skillsWeb = [
+type SkillItem = {
+  title: string;
+  icon: string;
+}
+
+const skillsWeb : SkillItem[] = [
   {
     title: "React.js / Next.js",
     icon: "fa-brands fa-react"
@@ -31,7 +36,7 @@ const skillsWeb = [
   }
 ];
 
-const skillsBusiness = [
+const skillsBusiness : SkillItem[] = [
   {
     title: "Power Apps",
     icon: "fa-brands fa-windows"
@@ -50,7 +55,7 @@ const skillsBusiness = [
   }
 ];
 
-function SkillCard ({title, icon}) {
+function SkillCard ({title, icon} : SkillItem) {
   return (
               <div>
                 <i className={icon}></i>
