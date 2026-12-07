@@ -2,9 +2,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
 
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
     text-decoration: none;
 }
 
@@ -657,13 +654,6 @@ color:#2878c9;
 }
 
 /* footer section styling */
-
-footer{
-    background: #fff;
-    padding: 15px 23px;
-    color: rgba(65, 63, 63, 0.993);
-    text-align: center;
-}
 
 footer span .lio2 {
     color: #2878c9;
