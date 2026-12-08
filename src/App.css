@@ -1,11 +1,6 @@
 /*  import google fonts */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
 
-*{
-    text-decoration: none;
-}
-
-
 html{
     scroll-behavior: smooth;
 }
@@ -653,22 +648,6 @@ color:#2878c9;
     color: #fff
 }
 
-/* footer section styling */
-
-footer span .lio2 {
-    color: #2878c9;
-}
-
-footer span a{
-    color: #2878c9;
-    text-decoration: none;
-}
-footer span a:hover{
-    text-decoration: underline;
-}
-
-
-
 /* rts section styling */
 .rts .title::after{
     content: "latest version";
@@ -967,9 +946,7 @@ footer span a:hover{
         font-size: 23px;
         line-height: 38px;
     }
-    footer span .hide{
-        display: none;
-    }
+
 
 
 
