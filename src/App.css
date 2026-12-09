@@ -34,8 +34,7 @@ section{
 }
 .about .about-content, 
 .rts .rts-content,
-.services .serv-content,
-.skills .skills-content, 
+.services .serv-content, 
 .rtsskills .rtsskills-content,
 .contact .contact-content{
     display: flex;
@@ -447,59 +446,9 @@ color:#2878c9;
 
 
 
-
-
-
-/* skills section styling */
-
-
 .skills .title::after{
     content: "what I know";
 }
-
-.skills .skills-content {
-    align-items: baseline;
-}
-
-.info {
-    align-items: right;
-}
-
-.skills .skills-content .column{
-    float: center;
-    width: 33.33%;
-}
-
-.skills .skills-content span{
-    font-weight: 500;
-    font-size: 18px;
-}
-
-.skills .skills-content .text{
-    font-size: 20px;
-    font-weight: 600;
-    margin-bottom: 10px;
-    text-align: left;
-}
-
-#tecno span{
-   font-weight: 600;
-}
-
-.lang{
-    font-weight: 600;
- }
-
-
-.skills i{
-    font-size: 30px;
-    padding: 2px;
-    padding-right: 10px;
-    color: #2878c9;
-    vertical-align:sub;
-}
-
-
 
 
 /* teams section styling */
@@ -653,7 +602,7 @@ color:#2878c9;
     .services .serv-content{
         grid-template-columns: repeat(2, 1fr);
     }
-    .skills .skills-content .column,
+ 
     .contact .contact-content .column{
         width: 100%;
         margin-bottom: 35px;
@@ -699,8 +648,7 @@ color:#2878c9;
     .rts .rts-content .text-2{
         font-size: 27px;
     }
-    .about .about-content .right .text, 
-    .skills .skills-content .left .text{
+    .about .about-content .right .text{
         font-size: 19px;
     }
 
