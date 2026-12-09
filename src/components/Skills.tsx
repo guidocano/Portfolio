@@ -66,6 +66,19 @@ const skillsLanguage : SkillItem[] = [
   }
 ];
 
+function SkillColumn({ heading, items }: { heading:string, items:SkillItem[] }) {
+  return (
+      <div className="w-1/3 max-[1200px]:w-full max-[1200px]:mb-[35px]">
+        <div className="text-[20px] font-semibold mb-[10px]">{heading}</div>
+        {items.map(({title, icon}) => {
+          return (
+            <SkillCard title={title} icon={icon} key={title}/>
+          )
+        })}
+      </div>
+  )
+}
+
 function SkillCard ({title, icon} : SkillItem) {
   return (
               <div>
@@ -78,37 +91,14 @@ function SkillCard ({title, icon} : SkillItem) {
 
 export default function Skills () {
     return (
-              <section className="skills" id="skills">
+      <section className="skills" id="skills">
         <div className="max-width">
           <h2 className="title">My skills</h2>
           <div className="skills-content flex flex-wrap items-baseline justify-between">
 
-            <div className="w-1/3 max-[1200px]:w-full max-[1200px]:mb-[35px]">
-              <div className="text-[20px] font-semibold mb-[10px]">Frontend & Web</div>
-              {skillsWeb.map(({title, icon}) => {
-                return (
-                  <SkillCard title={title} icon={icon} key={title}/>
-                )
-              })}
-            </div>
-
-            <div className="w-1/3 max-[1200px]:w-full max-[1200px]:mb-[35px]">
-              <div className="text-[20px] font-semibold mb-[10px]">Business Apps & Automation</div>
-              {skillsBusiness.map(({title, icon}) => {
-                return (
-                  <SkillCard title={title} icon={icon} key={title}/>
-                )
-              })}
-            </div>
-
-            <div className="w-1/3 max-[1200px]:w-full max-[1200px]:mb-[35px]">
-              <div className="text-[20px] font-semibold mb-[10px]">Languages</div>
-              {skillsLanguage.map(({title, icon}) => {
-                return (
-                  <SkillCard title={title} icon={icon} key={title}/>
-                )
-              })}
-            </div>
+            <SkillColumn heading='Frontend & Web' items={skillsWeb} />
+            <SkillColumn heading='Business Apps & Automation' items={skillsBusiness} />
+            <SkillColumn heading='Languages' items={skillsLanguage} />
 
           </div>
         </div>
