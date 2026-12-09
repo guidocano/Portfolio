@@ -34,20 +34,20 @@ const contactItems: ContactItem[] = [
 function ContactCard({ icon, title, subtitle, link, target } : ContactItem) {
   const rel = target ? "noreferrer" : undefined;
   return (
-    <div className="row">
-      <a target={target} rel={rel} className="head" href={link}>
-        <i className={icon} />
+    <div className="flex h-[55px] items-center">
+      <a target={target} rel={rel} href={link}>
+        <i className={`${icon} text-[#2878c9] text-[30px]`} />
       </a>
-      <div className="info">
+      <div className="ml-[30px] mt-[20px]">
         <a
-          className="head"
+          className="font-medium"
           target={target}
           rel={rel}
           href={link}
         >
           {title}
         </a>
-        <div className="sub-title">{subtitle}</div>
+        <div className="text-[#555]">{subtitle}</div>
       </div>
     </div>
   );
@@ -61,13 +61,13 @@ export default function Contact() {
         <h2 className="title">Contact info</h2>
         <div className="contact-content">
           <div className="column left">
-            <div className="icons">
+            <div className="my-[10px]">
               
-              <div className="row">
-                <i className="fas fa-map-marker-alt"></i>
-                <div className="info">
-                  <div className="head">Buenos Aires, Argentina</div>
-                  <div className="sub-title">GMT-3</div>
+              <div className="flex h-[55px] items-center">
+                <i className="fas fa-map-marker-alt text-[#2878c9] text-[30px]"></i>
+                <div className="ml-[30px] mt-[20px]">
+                  <div className="font-medium">Buenos Aires, Argentina</div>
+                  <div className="text-[#555]">GMT-3</div>
                 </div>
               </div>
 

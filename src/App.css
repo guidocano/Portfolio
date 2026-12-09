@@ -1,14 +1,6 @@
 /*  import google fonts */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
 
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    text-decoration: none;
-}
-
-
 html{
     scroll-behavior: smooth;
 }
@@ -42,8 +34,7 @@ section{
 }
 .about .about-content, 
 .rts .rts-content,
-.services .serv-content,
-.skills .skills-content, 
+.services .serv-content, 
 .rtsskills .rtsskills-content,
 .contact .contact-content{
     display: flex;
@@ -171,33 +162,7 @@ section .title2::after, .title::after{
     cursor: pointer;
     display: none;
 }
-.scroll-up-btn{
-    position: fixed;
-    height: 45px;
-    width: 42px;
-    background: #2878c9;
-    right: 30px;
-    bottom: 10px;
-    text-align: center;
-    line-height: 45px;
-    color: #fff;
-    z-index: 9999;
-    font-size: 30px;
-    border-radius: 6px;
-    border-bottom-width: 2px;
-    cursor: pointer;
-    opacity: 0;
-    pointer-events: none;
-    transition: all 0.3s ease;
-}
-.scroll-up-btn.show{
-    bottom: 30px;
-    opacity: 1;
-    pointer-events: auto;
-}
-.scroll-up-btn:hover{
-    filter: brightness(90%);
-}
+
 /* home section styling */
 .home img{
     display:none;
@@ -481,59 +446,9 @@ color:#2878c9;
 
 
 
-
-
-
-/* skills section styling */
-
-
 .skills .title::after{
     content: "what I know";
 }
-
-.skills .skills-content {
-    align-items: baseline;
-}
-
-.info {
-    align-items: right;
-}
-
-.skills .skills-content .column{
-    float: center;
-    width: 33.33%;
-}
-
-.skills .skills-content span{
-    font-weight: 500;
-    font-size: 18px;
-}
-
-.skills .skills-content .text{
-    font-size: 20px;
-    font-weight: 600;
-    margin-bottom: 10px;
-    text-align: left;
-}
-
-#tecno span{
-   font-weight: 600;
-}
-
-.lang{
-    font-weight: 600;
- }
-
-
-.skills i{
-    font-size: 30px;
-    padding: 2px;
-    padding-right: 10px;
-    color: #2878c9;
-    vertical-align:sub;
-}
-
-
 
 
 /* teams section styling */
@@ -616,214 +531,7 @@ color:#2878c9;
     background: #111;
     content: "get in touch";
 }
-.contact .contact-content .column{
-    width: calc(90%);
-    align-items: center;
-}
-.contact .contact-content .text{
-    font-size: 20px;
-    font-weight: 600;
-    margin-bottom: 10px;
-}
 
-.contact .contact-content .left p{
-    text-align: justify;
-}
-.contact .contact-content .left .icons{
-    margin: 10px 0;
-}
-.contact .contact-content .row{
-    display: flex;
-    height: 55px;
-    align-items: center;
-}
-.contact .contact-content .row .info{
-    margin-left: 30px;
-    margin-top: 20px;
-}
-.contact .contact-content .row i{
-    font-size: 30px;
-    color: #2878c9;
-}
-.contact .contact-content .info .head{
-    font-weight: 500;
-}
-.contact .contact-content .info .sub-title{
-    color: #555;
-}
-
-.contact a{
-    color: #fff
-}
-
-/* footer section styling */
-
-footer{
-    background: #fff;
-    padding: 15px 23px;
-    color: rgba(65, 63, 63, 0.993);
-    text-align: center;
-}
-
-footer span .lio2 {
-    color: #2878c9;
-}
-
-footer span a{
-    color: #2878c9;
-    text-decoration: none;
-}
-footer span a:hover{
-    text-decoration: underline;
-}
-
-
-
-/* rts section styling */
-.rts .title::after{
-    content: "latest version";
-}
-
-.rts .rts-content .left img{
-    height: 400px;
-    width: 400px;
-    object-fit: cover;
-    border-radius: 6px;
-}
-
-.rts .rts-content .right .text{
-    font-size: 25px;
-    font-weight: 600;
-    margin-bottom: 10px;
-
-}
-.rts .rts-content .right .text span{
-    color: #2878c9;
-}
-
-.rts .left{
-    width: 75%;
-    text-align: center;
-}
-
-
-.rts .rts-content .right p{
-    text-align: justify;
-}
-.rts .rts-content .left a{
-    display: inline-block;
-    background: #2878c9;
-    color: #fff;
-    font-size: 20px;
-    font-weight: 500;
-    padding: 10px 30px;
-    margin-top: 20px;
-    border-radius: 6px;
-    border: 2px solid #2878c9;
-    transition: all 0.3s ease;
-}
-.rts .rts-content .left a:hover{
-    color: #2878c9;
-    background: none;
-}
-
-.rts i{
-    color: #2878c9;
-}
-
-
-
-
-/* rtsskills section styling */
-
-/* .rts-images{
-    width: 100%;
-    display:flex;
-    flex-wrap: wrap;
-    align-items: center;
-
-}
-
-.rtsskills .rtsskills-content .column img{
-    width:40vw;
-    border:#333;
-    border-style: solid;
-    margin:10px;
-} */
-
-
-.rts-images{
-    display:flex;
-    flex-wrap: wrap;
-    width:90vw;
-    align-items: center;
-    text-align: center;
-}
-
-.rtsskills .rtsskills-content .column img{
-    width: 550px;
-    margin-right: 10px;
-    margin-top: 10px;
-    margin-bottom: 10px;
-    max-width: 100%;
-    border:#999;
-    border-style: solid;
-}
-
-.rtsskills{
-    background: #111;
-}
-
-.rtsskills .title{
-    background: #111;
-    color: #fff;
-}
-
-.rtsskills .title::before,
-.teams .title::before{
-    background: #fff;
-    width: 165px;
-}
-
-.rtsskills .title::after{
-    content: "more info";
-    background: #111;
-}
-
-.rtsskills .rtsskills-content {
-    align-items: baseline;
-    color: #fff;
-}
-
-.rtsskills .rtsskills-content span{
-    font-weight: 500;
-    font-size: 18px;
-}
-
-.rtsskills .rtsskills-content .text{
-    font-size: 20px;
-    font-weight: 600;
-    margin-bottom: 10px;
-    text-align: left;
-}
-
-
-/* responsive media query start */
-/* @media (max-width: 1104px) {
-    .about .about-content .left img{
-        height: 350px;
-        width: 350px;
-    }
-
-    .rts .left{
-        width: 100%;
-    }
-}
-@media (max-width: 991px) {
-    .max-width{
-        padding: 0 50px;
-    }
-} */
 
 @media (max-width: 1200px){
 
@@ -894,7 +602,7 @@ footer span a:hover{
     .services .serv-content{
         grid-template-columns: repeat(2, 1fr);
     }
-    .skills .skills-content .column,
+ 
     .contact .contact-content .column{
         width: 100%;
         margin-bottom: 35px;
@@ -940,8 +648,7 @@ footer span a:hover{
     .rts .rts-content .text-2{
         font-size: 27px;
     }
-    .about .about-content .right .text, 
-    .skills .skills-content .left .text{
+    .about .about-content .right .text{
         font-size: 19px;
     }
 
@@ -958,30 +665,6 @@ footer span a:hover{
     .card-hidden {
         display: none;
     }
-
-    .contact .right form .fields{
-        flex-direction: column;
-    }
-    .contact .right form .name,
-    .contact .right form .email{
-        margin: 0;
-    }
-    .right form .error-box{
-       width: 150px;
-    }
-    .scroll-up-btn{
-        right: 15px;
-        bottom: 15px;
-        height: 38px;
-        width: 35px;
-        font-size: 23px;
-        line-height: 38px;
-    }
-    footer span .hide{
-        display: none;
-    }
-
-
 
 }
 /* inline links inside the About text */
@@ -1008,6 +691,7 @@ footer span a:hover{
     border-radius: 20px;
     transition: all 0.3s ease;
 }
+
 .services .serv-content .card:hover .badge{
     background: #fff;
     color: #2878c9;

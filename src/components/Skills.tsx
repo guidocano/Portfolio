@@ -55,11 +55,35 @@ const skillsBusiness : SkillItem[] = [
   }
 ];
 
+const skillsLanguage : SkillItem[] = [
+  {
+    title: "English: Bilingual (C2)",
+    icon: "fas fa-globe-europe"
+  },
+  {
+    title: "Spanish: Native",
+    icon: "fas fa-globe-americas"
+  }
+];
+
+function SkillColumn({ heading, items }: { heading:string, items:SkillItem[] }) {
+  return (
+      <div className="w-1/3 max-[1200px]:w-full max-[1200px]:mb-[35px]">
+        <div className="text-[20px] font-semibold mb-[10px]">{heading}</div>
+        {items.map(({title, icon}) => {
+          return (
+            <SkillCard title={title} icon={icon} key={title}/>
+          )
+        })}
+      </div>
+  )
+}
+
 function SkillCard ({title, icon} : SkillItem) {
   return (
               <div>
-                <i className={icon}></i>
-                <span>{title}</span>
+                <i className={`${icon} text-[30px] p-[2px] pr-[10px] text-[#2878c9] align-sub`}></i>
+                <span className="font-medium text-[18px]">{title}</span>
               </div>
   )
 }
@@ -67,46 +91,15 @@ function SkillCard ({title, icon} : SkillItem) {
 
 export default function Skills () {
     return (
-              <section className="skills" id="skills">
+      <section className="skills" id="skills">
         <div className="max-width">
           <h2 className="title">My skills</h2>
-          <div className="skills-content">
+          <div className="skills-content flex flex-wrap items-baseline justify-between">
 
-            <div className="column" id="tecno">
-              <div className="text">Frontend & Web</div>
-              {skillsWeb.map(({title, icon}) => {
-                return (
-                  <SkillCard title={title} icon={icon} key={title}/>
-                )
-              })}
-            </div>
+            <SkillColumn heading='Frontend & Web' items={skillsWeb} />
+            <SkillColumn heading='Business Apps & Automation' items={skillsBusiness} />
+            <SkillColumn heading='Languages' items={skillsLanguage} />
 
-            <div className="column">
-              <div className="text">Business Apps & Automation</div>
-              {skillsBusiness.map(({title, icon}) => {
-                return (
-                  <SkillCard title={title} icon={icon} key={title}/>
-                )
-              })}
-            </div>
-
-            <div className="column">
-
-              <div className="text">Languages:</div>
-
-              <div>
-                <div>
-                  <i className="fas fa-globe-europe"></i>
-                  <span className="lang">English:</span> <span>Bilingual (C2)</span>
-                </div>
-
-                <div>
-                  <i className="fas fa-globe-americas"></i>
-                  <span className="lang">Spanish:</span> <span>Native</span>
-                </div>
-              </div>
-
-            </div>
           </div>
         </div>
       </section>
