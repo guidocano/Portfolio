@@ -29,13 +29,11 @@ section{
     padding: 0 80px;
     margin: auto;
 }
-.about, .services, .skills, .teams, .contact, .rts, .rtsskills, footer{
+.about, .services, .skills, .contact, footer{
     font-family: 'Poppins', sans-serif;
 }
-.about .about-content, 
-.rts .rts-content,
-.services .serv-content, 
-.rtsskills .rtsskills-content,
+.about .about-content,
+.services .serv-content,
 .contact .contact-content{
     display: flex;
     flex-wrap: wrap;
@@ -53,16 +51,6 @@ section .title{
     font-family: 'Ubuntu', sans-serif;
 }
 
-section .title2{
-    position: relative;
-    text-align: center;
-    font-size: 40px;
-    font-weight: 500;
-    margin-top: 0px;
-    padding-bottom: 20px;
-    font-family: 'Ubuntu', sans-serif;
-}
-
 section .title::before{
     content: "";
     position: absolute;
@@ -74,19 +62,7 @@ section .title::before{
     transform: translateX(-50%);
 }
 
-section .title2::before{
-    content: "";
-    position: absolute;
-    bottom: 0px;
-    left: 50%;
-    width: 100px;
-    height: 3px;
-    background: #111;
-    transform: translateX(-50%);
-}
-
-
-section .title2::after, .title::after{
+.title::after{
     position: absolute;
     bottom: -8px;
     left: 50%;
@@ -125,12 +101,6 @@ section .title2::after, .title::after{
     transition: all 0.3s ease;
 }
 
-.navbar .version{
-    font-size:18px;
-    color:  #fff;
-    opacity: 0.2;
-}
-
 .navbar.sticky .logo a span{
     color: #fff;
 }
@@ -164,10 +134,6 @@ section .title2::after, .title::after{
 }
 
 /* home section styling */
-.home img{
-    display:none;
-}
-
 .home{
     display: flex;
     background: #222 url("./assets/image.png") no-repeat;
@@ -183,9 +149,6 @@ section .title2::after, .title::after{
 .home .max-width{
   width: 100%;
   display: flex;
-}
-.home .max-width .row{
-  margin-right: 0;
 }
 .home .home-content .text-1{
     font-size: 27px;
@@ -233,36 +196,6 @@ section .title2::after, .title::after{
     content: "who I am";
 }
 
-.about .title2::after{
-    content: "</>";
-}
-
-.about .title2::after{
-color:#2878c9;
-}
-
-/* .about .about-content .left{
-    width: 40%;
-}*/
-
-.about .about-content .left2{
-    width: 47%;
-} 
-
-
-
-.about .about-content .left img{
-    height: 320px;
-    width: 320px;
-    object-fit: cover;
-}
-/* .about .about-content .right{
-    width: 60%;
-}*/
-
-.about .about-content .right2{
-    width: 46%;
-} 
 .about .about-content .right .text{
     font-size: 25px;
     font-weight: 600;
@@ -302,76 +235,6 @@ color:#2878c9;
 }
 
 
-.coursesContainer{
-    margin-top: 50px;
-}
-
-/* COURSES STYLE */
-
-.courses {
-    margin-top: -110px!important;
-}
-
-.about-content2 {
-    align-items:baseline!important;
-}
-
-.text2{
-    font-size: 20px;
-    font-weight: 600;
-    padding-bottom: 10px;
-}
-
-.courseDiv{
-    align-items: center;
-    padding-top: 5px;
-    padding-bottom: 15px;
-    display: inline-flex;
-}
-
-.cac{
-    height: 42px;
-    vertical-align:bottom;
-    margin-right: 10px;
-
-}
-
-.sabioImage{
-    height: 40px;
-    margin-right: 10px;
-    border-radius: 45px;
-    border: 2px solid rgba(65, 63, 63, 0.2);
-}
-
-.ispcImage{
-    height: 42px;
-    border-radius: 45px;
-    margin-right: 10px;
-
-}
-
-.udemyImage{
-    height: 43px;
-    border-radius: 45px;
-    margin-right: 10px;
-    border: 2px solid rgba(65, 63, 63, 0.2);
-}
-
-.textStrong{
-    font-weight: 600;
-}
-.coder{
-    height: 60px;
-    vertical-align:bottom;
-    margin-right: 9px;
-}
-
-.cactext{
-    font-size: 18px;
-    display: flex;
-    flex-wrap: wrap;
-}
-
 /* PROJECTS SECTION */
 
 .services {
@@ -382,19 +245,17 @@ color:#2878c9;
     color:#fff
 }
 
-.services, .teams, .contact{
+.services, .contact{
     color:#fff;
     background: #111;
 }
 
-.services .title::before,
-.teams .title::before{
+.services .title::before{
     background: #fff;
     width: 170px;
 }
 
-.services .title::after,
-.teams .title::after{
+.services .title::after{
     background: #111;
     content: "latest works";
 }
@@ -438,11 +299,6 @@ color:#2878c9;
     margin: 10px 0 7px 0;
 }
 
-.icon-small{
-    font-size: 15px!important;
-    color: white !important;
-}
-
 
 
 
@@ -451,70 +307,6 @@ color:#2878c9;
 }
 
 
-/* teams section styling */
-
-
-.teams .title::after{
-    content: "who with me";
-}
-.teams .carousel .card{
-    background: #222;
-    border-radius: 6px;
-    padding: 25px 35px;
-    text-align: center;
-    overflow: hidden;
-    transition: all 0.3s ease;
-}
-.teams .carousel .card:hover{
-    background: #2878c9;
-}
-.teams .carousel .card .box{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.3s ease;
-}
-.teams .carousel .card:hover .box{
-    transform: scale(1.05);
-}
-.teams .carousel .card .text{
-    font-size: 25px;
-    font-weight: 500;
-    margin: 10px 0 7px 0;
-}
-.teams .carousel .card img{
-    height: 150px;
-    width: 150px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 5px solid #2878c9;
-    transition: all 0.3s ease;
-}
-.teams .carousel .card:hover img{
-    border-color: #fff;
-}
-.owl-dots{
-    text-align: center;
-    margin-top: 20px;
-}
-.owl-dot{
-    height: 13px;
-    width: 13px;
-    margin: 0 5px;
-    outline: none!important;
-    border-radius: 50%;
-    border: 2px solid #2878c9!important;
-    transition: all 0.3s ease;
-}
-.owl-dot.active{
-    width: 35px;
-    border-radius: 14px;
-}
-.owl-dot.active,
-.owl-dot:hover{
-    background: #2878c9!important;
-}
 /* contact section styling */
 
 .contact{
@@ -534,10 +326,6 @@ color:#2878c9;
 
 
 @media (max-width: 1200px){
-
-    .rts .left{
-        width: 100%;
-    } 
     .menu-btn{
         display: block;
         z-index: 999;
@@ -567,12 +355,10 @@ color:#2878c9;
         margin: 20px 0;
         font-size: 25px;
     }
-    .home .home-content .text-2,
-    .rts .rts-content .text-2{
+    .home .home-content .text-2{
         font-size: 70px;
     }
-    .home .home-content .text-3,
-    .rts .rts-content .text-3{
+    .home .home-content .text-3{
         font-size: 35px;
     }
     .home .home-content a{
@@ -585,12 +371,6 @@ color:#2878c9;
     .about .about-content .column{
         width: 100%;
     }
-    .about .about-content .left{
-        display: flex;
-        justify-content: center;
-        margin: 0 auto 60px;
-    }
-
     .cvs {
         padding-top: 30px;
         width: 90%;
@@ -612,12 +392,10 @@ color:#2878c9;
     .max-width{
         padding: 0 23px;
     }
-    .home .home-content .text-2,
-    .rts .rts-content .text-2{
+    .home .home-content .text-2{
         font-size: 60px;
     }
-    .home .home-content .text-3,
-    .rts .rts-content .text-3{
+    .home .home-content .text-3{
         font-size: 32px;
     }
     .home .home-content a{
@@ -625,12 +403,6 @@ color:#2878c9;
     }
     .services .serv-content{
         grid-template-columns: 1fr;
-    }
-
-    .text2{
-        font-size: 20px;
-        font-weight: 600;
-        padding-bottom: 10px;
     }
 }
 
@@ -640,30 +412,15 @@ color:#2878c9;
         background-position: 30% 50%;
     }
 
-    .home .home-content .text-2,
-    .rts .rts-content .text-2{
+    .home .home-content .text-2{
         font-size: 50px;
-    }
-    .home .home-content .text-3
-    .rts .rts-content .text-2{
-        font-size: 27px;
     }
     .about .about-content .right .text{
         font-size: 19px;
     }
 
-    .about .about-content .left img{
-        height: 270px;
-        width: 270px;
-        object-fit: cover;
-    }
-
     .cvs {
         margin-top: -25px;
-    }
-
-    .card-hidden {
-        display: none;
     }
 
 }

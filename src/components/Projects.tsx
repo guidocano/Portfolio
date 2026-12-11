@@ -39,19 +39,12 @@ const projectItems : ProjectItem[] = [
 function ProjectCard ({title, description, link, icon, badge}: ProjectItem) {
   return (
           <div className="card">
-            <a
-              href={link}
-              target="_blank"
-              rel="noreferrer"
-              className="hyper"
-            >
+            <a href={link} target="_blank" rel="noreferrer" className="hyper">
               {badge && <span className="badge">{badge}</span>}
               <div className="box">
                 <i className={icon}></i>
                 <div className="text">{title}</div>
-                <p>
-                  {description}
-                </p>
+                <p>{description}</p>
               </div>
             </a>
           </div>
