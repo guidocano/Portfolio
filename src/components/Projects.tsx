@@ -38,20 +38,13 @@ const projectItems : ProjectItem[] = [
 
 function ProjectCard ({title, description, link, icon, badge}: ProjectItem) {
   return (
-          <div className="card">
-            <a
-              href={link}
-              target="_blank"
-              rel="noreferrer"
-              className="hyper"
-            >
-              {badge && <span className="badge">{badge}</span>}
-              <div className="box">
-                <i className={icon}></i>
-                <div className="text">{title}</div>
-                <p>
-                  {description}
-                </p>
+          <div className="relative bg-[#222] text-center rounded-[6px] py-[50px] px-[25px] cursor-pointer transition-all duration-300 ease-in-out border-[5px] border-[#111] hover:bg-[#2878c9] group">
+            <a href={link} target="_blank" rel="noreferrer" className="hyper">
+              {badge && <span className="absolute top-[12px] right-[12px] bg-[#2878c9] text-white text-[12px] font-semibold tracking-[0.5px] uppercase py-[3px] px-[10px] rounded-[20px] transition-all duration-300 ease-in-out group-hover:bg-white group-hover:text-[#2878c9]">{badge}</span>}
+              <div className="transition-all duration-300 ease-in-out group-hover:scale-105">
+                <i className={`${icon} text-[50px] text-[#2878c9] transition-colors duration-300 ease-in-out group-hover:text-white`}/>
+                <div className="text-[25px] font-medium mt-[10px] mb-[7px]">{title}</div>
+                <p>{description}</p>
               </div>
             </a>
           </div>
@@ -63,7 +56,7 @@ export default function Projects() {
     <section className="services" id="services">
       <div className="max-width">
         <h2 className="title">My Projects</h2>
-        <div className="serv-content">
+        <div className="serv-content grid grid-cols-4 gap-[15px] max-[1200px]:grid-cols-2 max-[690px]:grid-cols-1">
 
           {
           projectItems.map((project) => {
@@ -73,7 +66,7 @@ export default function Projects() {
 
         </div>
 
-        <p className="more-projects">
+        <p className="text-center mt-[30px] text-[#2878c9] font-medium hover:underline">
           <a href="https://github.com/guidocano" target="_blank" rel="noreferrer">
             More on GitHub <i className="fa-solid fa-arrow-right"></i>
           </a>
