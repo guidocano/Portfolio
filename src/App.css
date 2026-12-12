@@ -33,7 +33,6 @@ section{
     font-family: 'Poppins', sans-serif;
 }
 .about .about-content,
-.services .serv-content,
 .contact .contact-content{
     display: flex;
     flex-wrap: wrap;
@@ -259,47 +258,6 @@ section .title::before{
     background: #111;
     content: "latest works";
 }
-.services .serv-content{
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 15px;
-    align-items: stretch;
-}
-.services .serv-content .card{
-    position: relative;
-    background: #222;
-    text-align: center;
-    border-radius: 6px;
-    padding: 50px 25px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    border: 5px #111 solid;
-}
-.services .serv-content .card:hover{
-    background: #2878c9;
-}
-.services .serv-content .card .box{
-    transition: all 0.3s ease;
-}
-.services .serv-content .card:hover .box{
-    transform: scale(1.05);
-}
-.services .serv-content .card i{
-    font-size: 50px;
-    color: #2878c9;
-    transition: color 0.3s ease;
-}
-.services .serv-content .card:hover i{
-    color: #fff;
-}
-
-.services .serv-content .card .text{
-    font-size: 25px;
-    font-weight: 500;
-    margin: 10px 0 7px 0;
-}
-
-
 
 
 .skills .title::after{
@@ -379,9 +337,6 @@ section .title::before{
     .about .about-content .right{
         flex: 100%;
     }
-    .services .serv-content{
-        grid-template-columns: repeat(2, 1fr);
-    }
  
     .contact .contact-content .column{
         width: 100%;
@@ -400,9 +355,6 @@ section .title::before{
     }
     .home .home-content a{
         font-size: 20px;
-    }
-    .services .serv-content{
-        grid-template-columns: 1fr;
     }
 }
 
@@ -430,39 +382,5 @@ section .title::before{
     font-weight: 600;
 }
 .about .about-content p a:hover{
-    text-decoration: underline;
-}
-
-/* "Latest" badge on a project card */
-.services .serv-content .card .badge{
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    background: #2878c9;
-    color: #fff;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-    padding: 3px 10px;
-    border-radius: 20px;
-    transition: all 0.3s ease;
-}
-
-.services .serv-content .card:hover .badge{
-    background: #fff;
-    color: #2878c9;
-}
-
-/* "More on GitHub" link below the project cards */
-.services .more-projects{
-    text-align: center;
-    margin-top: 30px;
-}
-.services .more-projects a{
-    color: #2878c9;
-    font-weight: 500;
-}
-.services .more-projects a:hover{
     text-decoration: underline;
 }
