@@ -66,8 +66,8 @@ export default function Projects() {
 
         </div>
 
-        <p className="text-center mt-[30px] text-[#2878c9] font-medium hover:underline">
-          <a href="https://github.com/guidocano" target="_blank" rel="noreferrer">
+        <p className="text-center mt-[30px] text-[#2878c9] font-medium">
+          <a href="https://github.com/guidocano" target="_blank" rel="noreferrer" className='hover:underline'>
             More on GitHub <i className="fa-solid fa-arrow-right"></i>
           </a>
         </p>
