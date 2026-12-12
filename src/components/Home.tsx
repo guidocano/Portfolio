@@ -24,7 +24,7 @@ export default function Home() {
       className="flex h-screen min-h-[500px] py-[90px] text-white font-ubuntu
       bg-[#222] photo-bg bg-no-repeat bg-cover bg-fixed bg-[position:60%_50%] max-[500px]:bg-[position:30%_50%]"
     >
-      <Container className="w-full flex">
+      <Container className="w-full flex my-auto">
         <div>
           <div className="text-[27px]">Hello, my name is</div>
           <div className="text-[75px] font-semibold ml-[-3px] max-[1200px]:text-[70px] max-[690px]:text-[60px] max-[500px]:text-[50px]">
