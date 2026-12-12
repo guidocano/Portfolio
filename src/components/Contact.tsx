@@ -1,4 +1,5 @@
-import "./../App.css";
+import Container from "./Container";
+import SectionTitle from "./SectionTitle";
 
 type ContactItem = {
     icon: string;
@@ -56,11 +57,11 @@ function ContactCard({ icon, title, subtitle, link, target } : ContactItem) {
 
 export default function Contact() {
   return (
-    <section className="contact" id="contact">
-      <div className="max-width">
-        <h2 className="title">Contact info</h2>
-        <div className="contact-content">
-          <div className="column left">
+    <section className="py-[90px] mb-[-10px] font-poppins text-white bg-[#222] photo-bg bg-no-repeat" id="contact">
+      <Container>
+        <SectionTitle title="Contact info" subtitle="get in touch" dark lineWidth="w-[150px]" />
+        <div className="flex flex-wrap items-center justify-between">
+          <div className="max-[1200px]:w-full max-[1200px]:mb-[35px]">
             <div className="my-[10px]">
               
               <div className="flex h-[55px] items-center">
@@ -86,7 +87,7 @@ export default function Contact() {
             </div>
           </div>
         </div>
-      </div>
+      </Container>
     </section>
   );
 }

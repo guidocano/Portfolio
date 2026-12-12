@@ -1,4 +1,5 @@
-import './../App.css'
+import Container from "./Container";
+import SectionTitle from "./SectionTitle";
 
 type SkillItem = {
   title: string;
@@ -91,17 +92,17 @@ function SkillCard ({title, icon} : SkillItem) {
 
 export default function Skills () {
     return (
-      <section className="skills" id="skills">
-        <div className="max-width">
-          <h2 className="title">My skills</h2>
-          <div className="skills-content flex flex-wrap items-baseline justify-between">
+      <section className="py-[90px] font-poppins" id="skills">
+        <Container>
+          <SectionTitle title="My skills" subtitle="what I know" />
+          <div className="flex flex-wrap items-baseline justify-between">
 
             <SkillColumn heading='Frontend & Web' items={skillsWeb} />
             <SkillColumn heading='Business Apps & Automation' items={skillsBusiness} />
             <SkillColumn heading='Languages' items={skillsLanguage} />
 
           </div>
-        </div>
+        </Container>
       </section>
     )
 }
