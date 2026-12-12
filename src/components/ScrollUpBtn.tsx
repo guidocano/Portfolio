@@ -18,7 +18,7 @@ export default function ScrollUpBtn() {
 
     return (
       <button
-        className={`fixed right-[30px] z-[9999] h-[45px] w-[42px] text-white text-[20px] cursor-pointer leading-[41px] bg-[#2878c9] border-2 border-[#2878c9] rounded-[6px] transition-all duration-300 ease-in-out hover:bg-transparent hover:text-[#2878c9]
+        className={`fixed right-[30px] z-[9999] h-[45px] w-[42px] text-white text-[20px] cursor-pointer leading-[41px] bg-[#2878c9] border-2 border-[#2878c9] rounded-[6px] transition-all duration-300 ease-in-out hover:bg-white hover:text-[#2878c9]
         max-[500px]:right-[15px] max-[500px]:h-[38px] max-[500px]:w-[35px] max-[500px]:leading-[34px]
         ${showScrollBtn ? 
         "bottom-[20px] opacity-100 max-[500px]:bottom-[15px]" : 
